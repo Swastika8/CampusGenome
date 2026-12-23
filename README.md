@@ -138,6 +138,8 @@ With the local app running, `npm run capture` saves screenshots to `tmp/qa`. The
 
 ## Current boundaries
 
+## Soon enough it will be made available to be used. 
+
 The map is schematic and the mood forecast is decorative. Image attachments use HTTP/HTTPS image URLs; an upload bucket and Google SSO are not configured. Demo content is explicitly labeled. The daily capsule draws from up to 100 fetched contributions; the common-room and discovery feeds are paginated. Remote images require network access, with a local campus-photo fallback. Rate limits currently use an in-process store; a multi-instance deployment needs shared rate-limit storage. Session storage is the default; persistent sign-in uses local storage.
 
 Academic project for the Software Engineering & Modeling Laboratory.
